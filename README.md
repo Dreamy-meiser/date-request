@@ -6,7 +6,7 @@
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2000&pause=500&color=00FFFF&center=true&vCenter=true&width=600&lines=%3E+INITIATING_LOVE_SEQUENCE...;%3E+LOADING_HEARTFELT_DATA...;%3E+POWER_LEVEL%3A_OUTERVERSAI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2000&pause=500&color=00FFFF&center=true&vCenter=true&width=600&lines=%3E+INITIATING_SHA_ESSENCE...;%3E+LOADING_HEARTFELT_DATA...;%3E+POWER_LEVEL%3A_OUTERVERSAI" alt="Typing SVG" />
 </p>
 
 <br>
